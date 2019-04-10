@@ -2,7 +2,7 @@
 
 ## Background
 
-In late 2018, I began writing a JS musical step sequencer called Groove Pizzeria. Groove Pizzeria is based off my academic colleague, Ethan Hein’s, circular step sequencer: Groove Pizza. Groove Pizzeria differentiates itself from its predecessor by visualizing the musical concepts polyrhythm and polymeter. Groove Pizzeria is currently in the working prototype stage. 
+In late 2018, I began writing a JS musical step sequencer called Groove Pizzeria. Groove Pizzeria is based off my academic colleague, Ethan Hein’s, circular step sequencer, Groove Pizza, which functions as both an instrument and a rhythm visualizer. Groove Pizzeria differentiates itself from its predecessor by visualizing the musical concepts polyrhythm and polymeter. Groove Pizzeria is currently in the working prototype stage. 
 
 ## Functionality and MVP
 
