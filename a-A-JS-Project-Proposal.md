@@ -9,8 +9,8 @@ In late 2018, I began writing a JS musical step sequencer called Groove Pizzeria
 For this project, I would like to bring it a bit further down the road by:
  	1.	making its design responsive, 
 	2. 	adapting its audio features to work across browsers,
-	2. 	creating an interactive tutorial, 
-	3.	and introducing an ability to add additional step sequencing interfaces, or pizzas.
+	3. 	creating an interactive tutorial, 
+	4.	and introducing an ability to add additional step sequencing interfaces, or pizzas.
 
 ## Design 
 
