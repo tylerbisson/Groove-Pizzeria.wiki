@@ -16,6 +16,7 @@ For this project, I would like to bring it a bit further down the road by:
 
 Below is an image of Groove Pizzeria in its current state. My new version will include tutorial modals that will succinctly guide a user through my app, however, it is equally possible to drag and drop and immediately interact with the interface. 
 
+[[https://github.com/tylerbisson/Grooove-Pizzaria/blob/gh-pages/prototype%202.jpg]]
 
 ## Architecture and Technologies 
 
